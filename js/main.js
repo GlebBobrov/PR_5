@@ -1,3 +1,7 @@
+import { initSlider } from "./slider.js";
+
+initSlider();
+
 const cartButton = document.querySelector("#cart-button");
 const modal = document.querySelector(".modal");
 const close = document.querySelector(".close");

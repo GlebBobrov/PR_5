@@ -838,3 +838,27 @@ button {
         margin-right: 0;
     }
 }
+
+.container-promo {
+    max-width: 100%;
+    overflow: hidden;
+}
+
+.swiper {
+    width: 100%;
+    padding-bottom: 50px;
+}
+
+.swiper-pagination-bullet-active {
+    background-color: #1890ff;
+}
+
+.swiper-slide .promo {
+    margin-bottom: 0;
+    box-shadow: 0 7px 12px rgba(158, 158, 163, 0.1);
+    height: 100%;
+}
+
+.swiper-slide {
+    height: auto;
+}
